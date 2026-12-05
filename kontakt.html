@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2ed">  <meta name="description" content="Vyžiadajte nezáväznú cenovú ponuku epoxidovej podlahy, nivelačky alebo povrchového systému.">
+  <title>Kontakt — Flovex</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">FLOVEX<span>Podlahy a povrchy</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-toggle-label">Menu</span><span class="menu-toggle-icon"></span></button>
+    <nav class="site-nav" id="site-nav"><a href="sluzby.html">Služby</a><a href="projekty.html">Projekty</a><a href="o-nas.html">O nás</a><a href="materialy.html">Materiály</a><a href="kontakt.html" aria-current="page">Kontakt</a></nav>
+    <a class="button button-outline header-cta" href="#popis-projektu">Požiadať o cenovú ponuku</a>
+  </header>
+  <main>
+    <section class="page-hero" id="kontakt">
+      <p class="eyebrow">Kontakt</p>
+      <div class="page-hero-grid"><h1>Povedzte nám<br>o svojom priestore.</h1><p>Odošlite základné parametre projektu. Ozveme sa vám s ďalším krokom a odporúčaním vhodného systému.</p></div>
+    </section>
+    <section class="section">
+      <div class="contact-layout">
+        <aside class="contact-details" aria-label="Kontaktné údaje">
+          <div class="contact-detail"><h2>Telefón</h2><a href="tel:+421944115260">0944 115 260</a></div>
+          <div class="contact-detail"><h2>E-mail</h2><a href="mailto:info@flovex.sk">info@flovex.sk</a></div>
+          <div class="contact-detail"><h2>Adresa</h2><p>Bajzova 33<br>010 01 Žilina</p></div>
+          <div class="contact-detail"><h2>Pracovná doba</h2><p>Po–Pi 8:00–17:00</p></div>
+          <iframe class="contact-map" title="Mapa — Flovex, Bajzova 33, Žilina" src="https://maps.google.com/maps?q=Bajzova%2033%2C%20010%2001%20%C5%BDilina&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </aside>
+        <form class="contact-form" id="contact-form" novalidate>
+          <label>Meno a priezvisko <input name="name" autocomplete="name" required></label>
+          <label>E-mail <input name="email" type="email" autocomplete="email" required></label>
+          <label>Telefón <input name="phone" type="tel" autocomplete="tel" required></label>
+          <label>Typ služby
+            <select name="service" required><option value="" selected disabled>Vyberte službu</option><option>Príprava podkladu</option><option>Nivelačné alebo liate stierky</option><option>Epoxidová podlaha</option><option>Polyuretánový povrch</option><option>Mikrocement</option><option>Iné</option></select>
+          </label>
+          <label>Približná plocha v m² <input name="area" type="number" min="0" step="1" placeholder="napr. 120"></label>
+          <label>Lokalita projektu <input name="location" required placeholder="Mesto alebo adresa"></label>
+          <label class="full">Preferovaný rozpočet (voliteľné)
+            <input name="budget" placeholder="napr. 5 000 – 10 000 €">
+          </label>
+          <label class="full" id="popis-projektu">Popis projektu
+            <textarea name="message" rows="6" required placeholder="Opíšte stav priestoru, požadovaný povrch alebo termín realizácie."></textarea>
+          </label>
+          <label class="full">Fotografie projektu (voliteľné)
+            <input name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+          </label>
+          <label class="consent" id="gdpr"><input name="gdpr" type="checkbox" required> <span>Súhlasím so spracovaním osobných údajov na účely spracovania tejto ponukovej žiadosti. *</span></label>
+          <div class="form-actions"><button class="button" type="submit">Požiadať o cenovú ponuku</button><p class="form-note" id="form-note" aria-live="polite"></p></div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-main"><div class="footer-brand"><a class="brand" href="index.html">FLOVEX<span>Podlahy a povrchy</span></a><p>Epoxidové, polyuretánové a nivelačné podlahové systémy.</p></div><div><h2>Navigácia</h2><a href="sluzby.html">Služby</a><a href="projekty.html">Projekty</a><a href="o-nas.html">O nás</a></div><div><h2>Informácie</h2><a href="materialy.html">Materiály a ceny</a><a href="kontakt.html">Kontakt</a></div><div><h2>Kontakt</h2><a href="tel:+421944115260">0944 115 260</a><a href="mailto:info@flovex.sk">info@flovex.sk</a><span>Bajzova 33, 010 01 Žilina</span></div></div>
+    <div class="footer-bottom"><span>© <span id="current-year"></span> Flovex</span><span>Žilina · Slovensko</span></div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
